@@ -3,6 +3,10 @@
 Digital Image Processing dönem projesi, Konu 10: Masa Tenisi Topu Yörünge Takibi.
 
 Bu repo Bilal Eren GÜÇLÜ, Eyüp Ensar ATLI ve Yavuz Selim GÜZEL'in proje reposudur.
+Öğrenci Numaraları:
+Bilal Eren GÜÇLÜ - 251451013
+Eyüp Ensar ATLI - 221451029
+Yavuz Selim GÜZEL - 200312020
 
 Sabit telefon kamerasıyla yandan çekilmiş masa tenisi videolarında topu bulur, kareler arasında takip eder, hareket yolunu görüntü üzerine çizer ve topun görünmediği kareleri belirtir. İleri hedefler: hızlı hareket bulanıklığı ve kısa süreli örtülme sonrasında takibi sürdürmek, düşey yön değişiminden masa üzerinde sekme adayları çıkarmak.
 
