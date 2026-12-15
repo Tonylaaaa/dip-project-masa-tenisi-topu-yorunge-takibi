@@ -227,16 +227,16 @@ Literatürdeki çalışmaların da topu hareket, renk ve şekil sırasıyla buld
 
 ### Öğrencinin dolduracağı bölüm
 - Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden?
-**[Yavuz dolduracak]**
+Yapay zekânın önerdiği ayrı betikler (`extract_clips.py`, `tune_hsv.py`) yerine kendi kullandığımız `clip_selector.py` ve `color_mask.py` (`run_demo`) akışını tercih ettik. Ayrıca yapay zekânın önerdiği revize eşikler ve sınırsız yedek kural yerine, salon videolarındaki testlere ve 1. üyenin hareket maskesiyle hibrit birleştirmeye (`dilate` + `bitwise_and` + `90 px` ROI fallback, Lab'da `L >= 190` ve `a, b ∈ [118, 138]`) dayalı kendi parametrelerimizi kullandık. Turuncu top varsayımı yerine videodaki beyaz topa göre düzenleme yaptık.
 - Hangi kodu ve sonucu kendimiz kontrol ettik?
 Üretilen kodlar salon videoları üzerinde çalıştırıldı; ilk testte alınan `argparse --video` hatası analiz edilerek dosya seçme penceresi (`tkinter`) eklendi ve 2×2 canlı karşılaştırma çıktılarında HSV'nin beyaz klima ile cam yansımalarında ürettiği gürültü gözlemlenerek ana renk uzayı CIE Lab olarak doğrulandı. (Yavuz'un kendi kaydından.)
 - Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?
-**[Yavuz dolduracak]**
+Literatür kısmında kullandığımız Zhang, Xu ve Tan (2010) ile renk segmentasyonu/uzayı yaklaşımına dayanak olan kaynakların kapsamını ve projemizdeki karşılığını inceleyip doğruladık.
 - Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?
-**[Yavuz dolduracak]**
+Yapay zekânın "veya" ile kararsız sunduğu genel/alternatif kaynak önerileri yerine projeye doğrudan uyan çalışmaları seçtik; ayrıca taslak şablondaki "etiketler çapraz kontrolle onaylandı" ifadesinin o aşamada gerçeği yansıtmadığını (ilk etiketlerde sapma bulunduğunu ve sonradan çapraz kontrolle düzeltildiğini) dikkate aldık.
 - Bu oturumda ne öğrendik?
-**[Yavuz dolduracak]**
-- Kaydı kontrol eden öğrenciler: **[Yavuz dolduracak]**
+HSV renk uzayının beyaz top ve parlak/yansımalı iç mekân koşullarında gürültü üretebildiğini, CIE Lab'ın parlaklığı renkten ayırarak daha temiz sonuç verdiğini ve renk eşiklemenin hareket maskesi + ROI yedeğiyle birleştirildiğinde arka plan gürültüsünü belirgin şekilde azalttığını öğrendik.
+- Kaydı kontrol eden öğrenciler: Yavuz Selim GÜZEL
 
 ---
 
