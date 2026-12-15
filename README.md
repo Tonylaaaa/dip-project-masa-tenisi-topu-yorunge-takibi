@@ -12,8 +12,8 @@ Yalnızca klasik görüntü işleme kullanılır: kare farkı, renk eşikleme, m
 
 | Üye | GitHub | Görev | Dosyalar |
 |---|---|---|---|
-| Eyüp Ensar ATLI | [EKİP DOLDURACAK] | 1. üye: hareket analizi ve ön işleme | `src/motion_mask.py` |
-| Yavuz Selim GÜZEL | [EKİP DOLDURACAK] | 2. üye: renk segmentasyonu ve maske birleştirme, veri ve etiketleme | `src/color_mask.py`, `src/clip_selector.py`, `src/label_tool.py` |
+| Eyüp Ensar ATLI | eyupensar101 | 1. üye: hareket analizi ve ön işleme | `src/motion_mask.py` |
+| Yavuz Selim GÜZEL | yselimguzel | 2. üye: renk segmentasyonu ve maske birleştirme, veri ve etiketleme | `src/color_mask.py`, `src/clip_selector.py`, `src/label_tool.py` |
 | Bilal Eren GÜÇLÜ | Tonylaaaa | 3. üye: kontur analizi, takip ve ileri hedefler | `src/tracker.py`, `src/main.py`, `src/degerlendir.py`, `src/capraz_kontrol.py`, `src/deneyler.py` |
 
 Kodun içinde her bölüm `[ÜYE 1 - ENSAR]`, `[ÜYE 2 - YAVUZ]`, `[ÜYE 3 - BİLAL]` başlıklarıyla işaretlidir. Önemli fonksiyonların amacı ve parametreleri kod içinde ayrıntılı açıklanmıştır.
@@ -74,7 +74,7 @@ Diğer seçenekler: `--kume gelistirme|test|hepsi`, `--yontem hareket|renk_hsv|r
 
 | Ne yapar | Komut |
 |---|---|
-| Yavuz: HSV / Lab / hibrit karşılaştırma ve eşik ayarı | `py src/color_mask.py --video v2_01_part1_yavas_4s_10s` |
+| Yavuz: HSV / Lab / hibrit karşılaştırma ve eşik ayarı | `py src/color_mask.py --video data/raw/v2_01_part1_yavas_4s_10s.mp4` |
 | Yavuz: uzun videodan klip kesme | `py src/clip_selector.py --video part1_yavas` |
 | Yavuz: kare kare etiketleme | `py src/label_tool.py --video v2_01_part1_yavas_4s_10s` |
 | Bilal: başka bir üyenin etiketlerini çapraz kontrol | `py src/capraz_kontrol.py --klip v2_01_part1_yavas_4s_10s --kontrol-eden <ad>` |

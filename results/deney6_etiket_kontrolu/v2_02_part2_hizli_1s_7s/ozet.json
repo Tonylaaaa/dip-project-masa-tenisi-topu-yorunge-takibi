@@ -1,0 +1,81 @@
+{
+  "kare_sayisi": 163,
+  "sure_sn": 5.4,
+  "tespit": 95,
+  "kestirim": 11,
+  "gorunmuyor": 57,
+  "tespit_orani": 0.5828,
+  "konum_bilinen_oran": 0.6503,
+  "ort_aday_sayisi": 1.15,
+  "farkli_iz_sayisi": 7,
+  "sekme_sayisi": 1,
+  "gorunmeyen_aralik_sayisi": 6,
+  "ms_kare": 3.43,
+  "gorunmeyen_araliklar": [
+    {
+      "bas_kare": 18,
+      "bit_kare": 25,
+      "bas_sn": 0.6,
+      "bit_sn": 0.83,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 27,
+      "bit_kare": 34,
+      "bas_sn": 0.9,
+      "bit_sn": 1.13,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 77,
+      "bit_kare": 84,
+      "bas_sn": 2.57,
+      "bit_sn": 2.8,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 99,
+      "bit_kare": 106,
+      "bas_sn": 3.3,
+      "bit_sn": 3.53,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 139,
+      "bit_kare": 154,
+      "bas_sn": 4.63,
+      "bit_sn": 5.13,
+      "kare_sayisi": 16
+    },
+    {
+      "bas_kare": 157,
+      "bit_kare": 163,
+      "bas_sn": 5.23,
+      "bit_sn": 5.43,
+      "kare_sayisi": 7
+    }
+  ],
+  "video": "v2_02_part2_hizli_1s_7s",
+  "yontem": "hareket",
+  "etiketli_kare": 163,
+  "top_gorunur_kare": 163,
+  "top_gorunmez_kare": 0,
+  "TP": 80,
+  "FP": 26,
+  "FN": 83,
+  "TN": 0,
+  "kesinlik": 0.7547,
+  "duyarlilik": 0.4908,
+  "F1": 0.5948,
+  "gorunmeyen_kare_dogrulugu": null,
+  "ort_piksel_hatasi": 16.77,
+  "medyan_piksel_hatasi": 5.19,
+  "sekme_etiket": 1,
+  "sekme_tahmin": 1,
+  "sekme_TP": 0,
+  "sekme_kesinlik": 0.0,
+  "sekme_duyarlilik": 0.0,
+  "kontrol_edilen_kare": 165,
+  "uyum_orani": 0.2909,
+  "duzeltilen_kare": 117
+}

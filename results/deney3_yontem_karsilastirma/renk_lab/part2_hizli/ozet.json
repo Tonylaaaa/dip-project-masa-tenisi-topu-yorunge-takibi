@@ -1,0 +1,207 @@
+{
+  "kare_sayisi": 1229,
+  "sure_sn": 41.0,
+  "tespit": 639,
+  "kestirim": 394,
+  "gorunmuyor": 196,
+  "tespit_orani": 0.5199,
+  "konum_bilinen_oran": 0.8405,
+  "ort_aday_sayisi": 9.14,
+  "farkli_iz_sayisi": 40,
+  "sekme_sayisi": 10,
+  "gorunmeyen_aralik_sayisi": 24,
+  "ms_kare": 48.95,
+  "gorunmeyen_araliklar": [
+    {
+      "bas_kare": 36,
+      "bit_kare": 43,
+      "bas_sn": 1.2,
+      "bit_sn": 1.43,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 49,
+      "bit_kare": 56,
+      "bas_sn": 1.63,
+      "bit_sn": 1.87,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 130,
+      "bit_kare": 137,
+      "bas_sn": 4.33,
+      "bit_sn": 4.57,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 271,
+      "bit_kare": 278,
+      "bas_sn": 9.03,
+      "bit_sn": 9.27,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 311,
+      "bit_kare": 318,
+      "bas_sn": 10.37,
+      "bit_sn": 10.6,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 383,
+      "bit_kare": 390,
+      "bas_sn": 12.77,
+      "bit_sn": 13.0,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 414,
+      "bit_kare": 421,
+      "bas_sn": 13.8,
+      "bit_sn": 14.03,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 451,
+      "bit_kare": 458,
+      "bas_sn": 15.03,
+      "bit_sn": 15.27,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 460,
+      "bit_kare": 467,
+      "bas_sn": 15.33,
+      "bit_sn": 15.57,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 504,
+      "bit_kare": 511,
+      "bas_sn": 16.8,
+      "bit_sn": 17.03,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 586,
+      "bit_kare": 593,
+      "bas_sn": 19.53,
+      "bit_sn": 19.77,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 643,
+      "bit_kare": 650,
+      "bas_sn": 21.43,
+      "bit_sn": 21.67,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 674,
+      "bit_kare": 681,
+      "bas_sn": 22.47,
+      "bit_sn": 22.7,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 716,
+      "bit_kare": 723,
+      "bas_sn": 23.87,
+      "bit_sn": 24.1,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 765,
+      "bit_kare": 772,
+      "bas_sn": 25.5,
+      "bit_sn": 25.73,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 799,
+      "bit_kare": 806,
+      "bas_sn": 26.63,
+      "bit_sn": 26.87,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 954,
+      "bit_kare": 961,
+      "bas_sn": 31.8,
+      "bit_sn": 32.03,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 975,
+      "bit_kare": 982,
+      "bas_sn": 32.5,
+      "bit_sn": 32.73,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1008,
+      "bit_kare": 1015,
+      "bas_sn": 33.6,
+      "bit_sn": 33.83,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1017,
+      "bit_kare": 1024,
+      "bas_sn": 33.9,
+      "bit_sn": 34.13,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1026,
+      "bit_kare": 1033,
+      "bas_sn": 34.2,
+      "bit_sn": 34.43,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1107,
+      "bit_kare": 1114,
+      "bas_sn": 36.9,
+      "bit_sn": 37.13,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1121,
+      "bit_kare": 1128,
+      "bas_sn": 37.37,
+      "bit_sn": 37.6,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1186,
+      "bit_kare": 1193,
+      "bas_sn": 39.53,
+      "bit_sn": 39.77,
+      "kare_sayisi": 8
+    }
+  ],
+  "video": "part2_hizli",
+  "yontem": "renk_lab",
+  "etiketli_kare": 165,
+  "top_gorunur_kare": 165,
+  "top_gorunmez_kare": 0,
+  "TP": 71,
+  "FP": 80,
+  "FN": 94,
+  "TN": 0,
+  "kesinlik": 0.4702,
+  "duyarlilik": 0.4303,
+  "F1": 0.4494,
+  "gorunmeyen_kare_dogrulugu": null,
+  "ort_piksel_hatasi": 168.53,
+  "medyan_piksel_hatasi": 18.32,
+  "sekme_etiket": 1,
+  "sekme_tahmin": 2,
+  "sekme_TP": 0,
+  "sekme_kesinlik": 0.0,
+  "sekme_duyarlilik": 0.0,
+  "kontrol_edilen_kare": 165,
+  "uyum_orani": 0.2909,
+  "duzeltilen_kare": 117
+}
