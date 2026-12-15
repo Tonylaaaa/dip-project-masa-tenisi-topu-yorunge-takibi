@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Erişim anahtarları / ortam dosyaları
+.env
+*.key
+secrets*
+
+# Büyük veri: 4 uzun video indirme bağlantısıyla paylaşılır (data/README.md)
+data/videolar/
+*.mp4
+# Yavuz'un etiketli kısa klipleri repoda kalır (örnek veri, ~20 MB)
+!data/raw/*.mp4
+
+# Üretilen işaretli videolar büyük (py src/main.py --video-yaz ile yeniden üretilir)
+results/**/isaretli.mp4
+
+# Araçların geçici dosyaları
+data/labels/*.tmp
+
+# Ekip içi talimat dosyası (repoya yüklenmez)
+MANUEL.md
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

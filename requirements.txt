@@ -1,0 +1,7 @@
+# Python 3.10 veya üzeri (geliştirme ve testler Python 3.14.5, Windows 11 ile yapıldı)
+# Etiketleme, klip seçme, çapraz kontrol ve canlı gösterim pencere açtığı için "headless" olmayan
+# opencv-python gerekir. Yavuz'un araçlarında video verilmezse açılan dosya seçme penceresi için
+# Python ile gelen tkinter kullanılır.
+opencv-python>=4.8
+numpy>=1.24
+# Geliştirme bilgisayarında kullanılan sürümler: opencv-python 5.0.0, numpy 2.5.4
