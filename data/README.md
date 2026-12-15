@@ -23,7 +23,24 @@
 - Ayrım video düzeyindedir; aynı videonun kareleri iki kümeye dağıtılmadı.
 - Birleşik (tek parça) video kullanılmaz.
 
-**Erişim:** Videolar büyük olduğu için (≈ 280 MB) repoya eklenmez. İndirme bağlantısı: **[EKİP DOLDURACAK: Google Drive / OneDrive bağlantısı]**. Öğretim elemanının erişimi teslimden önce kontrol edilmeli. İndirilen videolar `data/videolar/` içine konur. Kod videoları sırasıyla `data/videolar/`, `../video/` ve `data/raw/` klasörlerinde arar.
+**Erişim.** Videolar büyük olduğu için (≈ 280 MB; part1 tek başına 116 MB, GitHub'ın 100 MB dosya sınırını aşıyor) repo içine eklenmez. Bunun yerine repo sayfasındaki **Releases** bölümünde `veri-v1` sürümüne eklenmiştir:
+
+https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/tag/veri-v1
+
+| Video | Doğrudan indirme |
+|---|---|
+| part1_yavas.mp4 (116 MB) | https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/download/veri-v1/part1_yavas.mp4 |
+| part2_hizli.mp4 (46 MB) | https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/download/veri-v1/part2_hizli.mp4 |
+| part3_hizli.mp4 (63 MB) | https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/download/veri-v1/part3_hizli.mp4 |
+| part4_son.mp4 (56 MB) | https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/download/veri-v1/part4_son.mp4 |
+
+Repo kökündeyken dördünü birden `data/videolar/` içine indirmek için (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force data/videolar | Out-Null; foreach ($v in "part1_yavas","part2_hizli","part3_hizli","part4_son") { Invoke-WebRequest "https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/download/veri-v1/$v.mp4" -OutFile "data/videolar/$v.mp4" }
+```
+
+Repo özel (private) ise bağlantılar yalnızca repoya erişimi olanlara açılır; öğretim elemanının erişimi teslimden önce kontrol edilmeli. Kod videoları sırasıyla `data/videolar/`, `../video/` ve `data/raw/` klasörlerinde arar.
 
 ## Etiketli klipler (`data/raw/`, `data/labels/`, `data/clips_log.csv`) — 2. üye (Yavuz)
 

@@ -84,7 +84,7 @@ Diğer seçenekler: `--kume gelistirme|test|hepsi`, `--yontem hareket|renk_hsv|r
 - **4 parça video** (1280×720, 30 fps):
   - geliştirme: `part1_yavas`, `part2_hizli`, `part3_hizli`
   - test: `part4_son`
-  - İndirme bağlantısı: **[EKİP DOLDURACAK]**.
+  - İndirme: [GitHub Release `veri-v1`](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/releases/tag/veri-v1). Videolar `data/videolar/` içine konur. Tek komutla indirmek için `data/README.md`'ye bakın.
 - **Etiketli klipler:** 4 kısa klip ve kare kare etiketleri repoda, `data/raw/` ve `data/labels/` içinde.
 
 Ayrıntılar `data/README.md` dosyasındadır.
