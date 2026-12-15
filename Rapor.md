@@ -61,7 +61,8 @@ kare ─► [ENSAR] gri + Gaussian 5×5 ─► merkezli üç kare farkı ─► 
   - Hareket maskesi genişletilerek kesiştirilir; böylece bulanık topun kenarları kaybolmaz.
   - Top yavaşlayıp hareket maskesi boşaldığında, takipçinin son bildiği merkezin çevresindeki renk maskesine geçilir. Bu merkez `tracker.selected_prediction` ile verilir.
 - **Kontur ve dairesellik (Bilal).** Ölçü `C = 4πA/P²`. Eşik Deney 4'te geliştirme F1'ine göre 0.7 seçildi.
-- **Nokta takibi (Bilal).** Top küçük olduğu için görünüm şablonu taşımaz; konum ve hıza dayalı eşleştirme yeterlidir (Yilmaz vd., 2006).
+- **Nokta takibi (Bilal).** Top küçük olduğu için görünüm şablonu taşımaz; konum ve hıza dayalı eşleştirme yeterlidir (Yilmaz vd., 2006). Komşu karelerde devamı olmayan adaylar iz onayına ulaşamaz (Tamaki ve Saito, 2013).
+- **Sekme (Bilal).** Topun düşey hızının yön değiştirdiği kare, masa bandındaysa sekme adayı sayılır (Tamaki ve Saito, 2013; Ning vd., 2023).
 
 ## 4. Karşılaştırmalı deneyler (geliştirme kümesi)
 
@@ -89,6 +90,22 @@ Her geliştirme videosunun ilk 300 karesi, eşik 20 (`results/deney1_hareket_yon
 - **three_frame** hareketli alanı two_frame'e göre yarıdan fazla azaltıyor; hayalet iz yok.
 - three_frame'de bileşen sayısı fazla, çünkü küçük topu eritmemek için açma kapalı. Kalan gürültü lekelerini kontur filtresi eliyor.
 - **static_bg** maskenin yaklaşık 1/3'ünü beyaz yapıyor. Nedeni el kamerası kayması ve oyuncuların baştan beri kadrajda olması.
+
+**Ensar'ın ek deneyleri** (PR #2):
+- `src/motion_maskilk.py` ilk bağımsız sürümdür. `results/motion_balanced/` görselleri bu sürümün denge ayarıyla (eşik 22, blur 5, açma 3, kapama 9) üretildi. Ana hatta bu ayar değil, yukarıdaki eşik 20 / açma yok / kapama 11 kullanılır.
+- Üç kare farkında iki fark görüntüsü `bitwise_and` ile birleştiriliyor. Bu işlem gri değerlere bit bazında uygulandığı için "iki fark da eşiğin üstünde" koşuluyla birebir aynı değildir (ör. 64 AND 63 = 0). Ensar, alternatif olarak `cv2.min` kullanan `and_mode='min'` seçeneğini ekledi ve part1–part3'ün tüm karelerinde karşılaştırdı (`results/and_mode_deneyi/`):
+
+| Video | Mod | Ort. beyaz piksel | Ort. bileşen | ms/kare |
+|---|---|---|---|---|
+| part1 | bitwise | 5 523 | 77.1 | 3.69 |
+| part1 | min | 7 585 | 50.0 | 3.43 |
+| part2 | bitwise | 10 046 | 91.6 | 3.69 |
+| part2 | min | 13 391 | 54.3 | 3.38 |
+| part3 | bitwise | 5 174 | 32.5 | 3.86 |
+| part3 | min | 6 684 | 19.2 | 3.57 |
+
+- `min`, `bitwise` maskesinin tamamını kapsıyor; beyaz piksel %29–37 artıyor, bileşen sayısı %35–41 azalıyor (top daha az parçalanıyor).
+- Bu seçenek ana hatta (`CenteredMotionMask`) **bağlı değildir**; bütün deneyler ve test `bitwise` ile yapıldı. PR #2 incelemesinde `min` geçici olarak ana hatta bağlanıp etiketli geliştirme kliplerinde denendi: F1 part1 0.776 → 0.783, part2 0.592 → 0.588, part3 0.288 → 0.344. Bu geçici değişiklik repoda yoktur; `min`'in ana hatta alınması sonraki çalışmadır.
 
 ### 4.2 Deney 2 — HSV ve Lab [2. üye, Yavuz]
 
@@ -263,10 +280,26 @@ Tek başına çalıştırmada kare başına yaklaşık 10 ms, canlı modda 22 ms
 
 ## 8. Ekip ve katkılar
 
-| Üye | Rol | Katkı |
-|---|---|---|
-| **Ensar** (1. üye) | Hareket analizi ve ön işleme | `src/motion_mask.py` `MotionMaskExtractor`: gri ton + blur, iki kare / üç kare / sabit arka plan farkı, eşikleme, morfoloji. İlk karşılaştırma deneyi (birleşik video; 4 videoya uyarlanmış hâli Deney 1). Yavuz'un etiketlerinin çapraz kontrolü (Bilal ile birlikte, 679 kare). **[Ensar kontrol edip ekleyecek]** |
-| **Yavuz** (2. üye) | Renk segmentasyonu, veri ve etiketleme | `src/color_mask.py`: HSV/Lab dönüşümü, top eşikleri, `combine_masks` (and / hibrit), karşılaştırma paneli ve eşik ayar aracı. `src/clip_selector.py`, `src/label_tool.py`. 4 klibin kesilmesi ve 679 karenin etiketlenmesi. HSV ve Lab gözlemleri (Deney 2). **[Yavuz kontrol edip ekleyecek]** |
-| **Bilal** (3. üye) | Kontur analizi, takip ve ileri hedefler | `src/tracker.py` (kontur filtreleri, takip, görünmeyen kareler, kestirim, sekme), `src/main.py` (ortak akış, canlı gösterim), `src/degerlendir.py`, `src/capraz_kontrol.py`, `src/deneyler.py` (Deney 1 uyarlaması, Deney 2–6, test). Etiketlerin çapraz kontrolü (Ensar ile birlikte). 4 video uyarlaması, README, Rapor, Literatür. |
+| Üye | GitHub | Rol | Katkı |
+|---|---|---|---|
+| **Eyüp Ensar ATLI** (1. üye) | eyupensar101 | Hareket analizi ve ön işleme | `src/motion_mask.py` `MotionMaskExtractor`: gri ton + blur, iki kare / üç kare / sabit arka plan farkı, eşikleme, morfoloji; `and_mode` seçeneği (`bitwise` / `min`) ve karşılaştırması. İlk sürüm `src/motion_maskilk.py` ve `results/motion_balanced/`. İlk karşılaştırma deneyi (birleşik video; 4 videoya uyarlanmış hâli Deney 1). Yavuz'un etiketlerinin çapraz kontrolü (Bilal ile birlikte, 679 kare). Literatür: Li vd. (2012), Tamaki ve Saito (2013), Hung (2018). Yavuz'un PR'ının incelemesi. |
+| **Yavuz Selim GÜZEL** (2. üye) | yselimguzel | Renk segmentasyonu, veri ve etiketleme | `src/color_mask.py`: HSV/Lab dönüşümü, top eşikleri, `combine_masks` (and / hibrit), karşılaştırma paneli ve eşik ayar aracı. `src/clip_selector.py`, `src/label_tool.py`. 4 klibin kesilmesi ve 679 karenin etiketlenmesi. HSV ve Lab görsel karşılaştırması ve değerlendirmesi (`results/deney2_renk_uzayi/`). Literatür: Sural vd. (2002), Zhang vd. (2010). Bilal'in PR'ının incelemesi. |
+| **Bilal Eren GÜÇLÜ** (3. üye) | Tonylaaaa | Kontur analizi, takip ve ileri hedefler | `src/tracker.py` (kontur filtreleri, takip, görünmeyen kareler, kestirim, sekme), `src/main.py` (ortak akış, canlı gösterim), `src/degerlendir.py`, `src/capraz_kontrol.py`, `src/deneyler.py` (Deney 1 uyarlaması, Deney 2–6, test). Etiketlerin çapraz kontrolü (Ensar ile birlikte). 4 video uyarlaması, README, Rapor, Literatür (6 kaynak). Repo kurulumu, Ensar'ın PR'larının incelemesi. |
+
+### 8.1 GitHub süreci
+
+Her üye kendi kısmını kendi dalından PR ile gönderdi; her PR'ı başka bir üye inceledi.
+
+| PR | Dal | Üye | İnceleyen | Sonuç |
+|---|---|---|---|---|
+| [#1](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/1) | `feature/motion-mask` | Ensar | Bilal | birleştirildi; inceleme yorumu birleştirmeden sonra eklendi |
+| [#2](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/2) | `feature/motion-mask` | Ensar | Bilal | onaylandı, birleştirildi |
+| [#3](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/3) | `feature/color-mask` | Yavuz | Ensar | onaylandı, birleştirildi |
+| [#4](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/4) | `feature/contour-tracking` | Bilal | Yavuz | onaylandı, birleştirildi |
+
+- Süreç sırasında main'e PR açılmadan doğrudan değişiklik yapıldı: `src/`, `data/` ve Deney 1 klasörleri silindi, `color_mask.py` kök dizine yüklendi. Silinenler PR #2 ve PR #4 ile geri geldi; kökteki dosya kaldırıldı.
+- Bunun tekrarlanmaması için main dalına koruma kuralı eklendi: değişiklik yalnızca PR ile ve en az bir onayla birleşebilir, main silinemez ve üzerine zorla yazılamaz.
+- PR #3'teki iki commit (`clip_selector.py`, `label_tool.py`, klipler ve etiketler) Bilal'in hesabıyla eklendi; dosyaların içeriği Yavuz'undur.
+- PR #2 incelemesinde istenen düzeltmeler (`and_mode`'un ana hatta bağlanması, eski yorumun güncellenmesi, `motion_maskilk.py`'nin kaldırılması) birleştirmeden önce yapılmadı; açık iş olarak kaldı.
 
 Yapay zekâ kullanımı: `YapayZeka.md`. Kaynaklar: `Literatur.md`.
