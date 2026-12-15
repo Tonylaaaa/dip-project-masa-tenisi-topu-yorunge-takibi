@@ -2,7 +2,7 @@
 
 * **Sorumlu Üye:** 2. Üye — Yavuz Selim GÜZEL
 * **İlgili Kod:** `src/color_mask.py`
-* **Veri Seti:** Sabit kameralı salon kayıtlarından seçilen 4 kesit (`v2_01` – `v2_04`), toplam **22.51 sn / 679 kare** (30 FPS) — 3 Geliştirme (`dev`, 520 kare) / 1 Test (`test`, 159 kare)
+* **Veri Seti:** Sabit kameralı salon kayıtlarından seçilen kesitler (`v2_01` – `v2_05` etiketli çıktılar), 30 FPS — Geliştirme (`dev`) ve Test (`test`) senaryoları
 
 ---
 
@@ -24,10 +24,23 @@
 
 ---
 
-## 3. Karşılaştırma Görselleri
+## 3. Karşılaştırma Görselleri (2x2 Paneller)
 
-*(Bu klasöre yüklediğin 2x2 karşılaştırma PNG dosya adlarıyla eşleştir:)*
+Her görselde sırasıyla **Orijinal Kare** (sol üst), **HSV Renk Maskesi** (sağ üst), **CIE Lab Renk Maskesi** (sol alt) ve **Hibrit (Lab + Hareket)** maskesi (sağ alt) yer almaktadır:
 
-![HSV vs CIE Lab ve Hibrit Maske — Örnek 1](./hsv_vs_lab_ornek_1.png)
+* **Yavaş ralli (`v2_01_part1_yavas_4s_10s`):**
+  ![Yavaş Ralli Kare 0002](./hsv_vs_lab_v2_01_part1_yavas_4s_10s_f0002.png)
+  ![Yavaş Ralli Kare 0064](./hsv_vs_lab_v2_01_part1_yavas_4s_10s_f0064.png)
+  ![Yavaş Ralli Kare 0093](./hsv_vs_lab_v2_01_part1_yavas_4s_10s_f0093.png)
 
-![HSV vs CIE Lab ve Hibrit Maske — Örnek 2](./hsv_vs_lab_ornek_2.png)
+* **Hızlı ralli — hareketli arka plan gürültüsü (`v2_02_part2_hizli_1s_7s`):**
+  ![Hızlı Ralli 1 Kare 0016](./hsv_vs_lab_v2_02_part2_hizli_1s_7s_f0016.png)
+  ![Hızlı Ralli 1 Kare 0052](./hsv_vs_lab_v2_02_part2_hizli_1s_7s_f0052.png)
+
+* **Hızlı ralli — beyaz arka plan ve cam yansıması (`v2_03_part3_hizli_2s_8s`):**
+  ![Hızlı Ralli 2 Kare 0085](./hsv_vs_lab_v2_03_part3_hizli_2s_8s_f0085.png)
+  ![Hızlı Ralli 2 Kare 0147](./hsv_vs_lab_v2_03_part3_hizli_2s_8s_f0147.png)
+
+* **Yüksek hız ve sekme (`v2_05_part4_son_0s_6s`):**
+  ![Yüksek Hız Kare 0014](./hsv_vs_lab_v2_05_part4_son_0s_6s_f0014.png)
+  ![Yüksek Hız Kare 0102](./hsv_vs_lab_v2_05_part4_son_0s_6s_f0102.png)
