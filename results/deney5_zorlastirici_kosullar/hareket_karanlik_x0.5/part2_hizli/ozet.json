@@ -1,0 +1,375 @@
+{
+  "kare_sayisi": 1229,
+  "sure_sn": 41.0,
+  "tespit": 333,
+  "kestirim": 95,
+  "gorunmuyor": 801,
+  "tespit_orani": 0.271,
+  "konum_bilinen_oran": 0.3483,
+  "ort_aday_sayisi": 0.51,
+  "farkli_iz_sayisi": 54,
+  "sekme_sayisi": 13,
+  "gorunmeyen_aralik_sayisi": 48,
+  "ms_kare": 19.77,
+  "gorunmeyen_araliklar": [
+    {
+      "bas_kare": 1,
+      "bit_kare": 25,
+      "bas_sn": 0.03,
+      "bit_sn": 0.83,
+      "kare_sayisi": 25
+    },
+    {
+      "bas_kare": 48,
+      "bit_kare": 63,
+      "bas_sn": 1.6,
+      "bit_sn": 2.1,
+      "kare_sayisi": 16
+    },
+    {
+      "bas_kare": 71,
+      "bit_kare": 109,
+      "bas_sn": 2.37,
+      "bit_sn": 3.63,
+      "kare_sayisi": 39
+    },
+    {
+      "bas_kare": 116,
+      "bit_kare": 123,
+      "bas_sn": 3.87,
+      "bit_sn": 4.1,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 130,
+      "bit_kare": 141,
+      "bas_sn": 4.33,
+      "bit_sn": 4.7,
+      "kare_sayisi": 12
+    },
+    {
+      "bas_kare": 151,
+      "bit_kare": 168,
+      "bas_sn": 5.03,
+      "bit_sn": 5.6,
+      "kare_sayisi": 18
+    },
+    {
+      "bas_kare": 182,
+      "bit_kare": 189,
+      "bas_sn": 6.07,
+      "bit_sn": 6.3,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 191,
+      "bit_kare": 224,
+      "bas_sn": 6.37,
+      "bit_sn": 7.47,
+      "kare_sayisi": 34
+    },
+    {
+      "bas_kare": 236,
+      "bit_kare": 245,
+      "bas_sn": 7.87,
+      "bit_sn": 8.17,
+      "kare_sayisi": 10
+    },
+    {
+      "bas_kare": 250,
+      "bit_kare": 260,
+      "bas_sn": 8.33,
+      "bit_sn": 8.67,
+      "kare_sayisi": 11
+    },
+    {
+      "bas_kare": 269,
+      "bit_kare": 276,
+      "bas_sn": 8.97,
+      "bit_sn": 9.2,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 285,
+      "bit_kare": 297,
+      "bas_sn": 9.5,
+      "bit_sn": 9.9,
+      "kare_sayisi": 13
+    },
+    {
+      "bas_kare": 319,
+      "bit_kare": 333,
+      "bas_sn": 10.63,
+      "bit_sn": 11.1,
+      "kare_sayisi": 15
+    },
+    {
+      "bas_kare": 345,
+      "bit_kare": 357,
+      "bas_sn": 11.5,
+      "bit_sn": 11.9,
+      "kare_sayisi": 13
+    },
+    {
+      "bas_kare": 359,
+      "bit_kare": 377,
+      "bas_sn": 11.97,
+      "bit_sn": 12.57,
+      "kare_sayisi": 19
+    },
+    {
+      "bas_kare": 384,
+      "bit_kare": 400,
+      "bas_sn": 12.8,
+      "bit_sn": 13.33,
+      "kare_sayisi": 17
+    },
+    {
+      "bas_kare": 427,
+      "bit_kare": 452,
+      "bas_sn": 14.23,
+      "bit_sn": 15.07,
+      "kare_sayisi": 26
+    },
+    {
+      "bas_kare": 461,
+      "bit_kare": 489,
+      "bas_sn": 15.37,
+      "bit_sn": 16.3,
+      "kare_sayisi": 29
+    },
+    {
+      "bas_kare": 494,
+      "bit_kare": 554,
+      "bas_sn": 16.47,
+      "bit_sn": 18.47,
+      "kare_sayisi": 61
+    },
+    {
+      "bas_kare": 608,
+      "bit_kare": 616,
+      "bas_sn": 20.27,
+      "bit_sn": 20.53,
+      "kare_sayisi": 9
+    },
+    {
+      "bas_kare": 622,
+      "bit_kare": 630,
+      "bas_sn": 20.73,
+      "bit_sn": 21.0,
+      "kare_sayisi": 9
+    },
+    {
+      "bas_kare": 638,
+      "bit_kare": 645,
+      "bas_sn": 21.27,
+      "bit_sn": 21.5,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 655,
+      "bit_kare": 667,
+      "bas_sn": 21.83,
+      "bit_sn": 22.23,
+      "kare_sayisi": 13
+    },
+    {
+      "bas_kare": 674,
+      "bit_kare": 695,
+      "bas_sn": 22.47,
+      "bit_sn": 23.17,
+      "kare_sayisi": 22
+    },
+    {
+      "bas_kare": 700,
+      "bit_kare": 712,
+      "bas_sn": 23.33,
+      "bit_sn": 23.73,
+      "kare_sayisi": 13
+    },
+    {
+      "bas_kare": 723,
+      "bit_kare": 734,
+      "bas_sn": 24.1,
+      "bit_sn": 24.47,
+      "kare_sayisi": 12
+    },
+    {
+      "bas_kare": 739,
+      "bit_kare": 746,
+      "bas_sn": 24.63,
+      "bit_sn": 24.87,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 756,
+      "bit_kare": 764,
+      "bas_sn": 25.2,
+      "bit_sn": 25.47,
+      "kare_sayisi": 9
+    },
+    {
+      "bas_kare": 772,
+      "bit_kare": 789,
+      "bas_sn": 25.73,
+      "bit_sn": 26.3,
+      "kare_sayisi": 18
+    },
+    {
+      "bas_kare": 794,
+      "bit_kare": 801,
+      "bas_sn": 26.47,
+      "bit_sn": 26.7,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 810,
+      "bit_kare": 826,
+      "bas_sn": 27.0,
+      "bit_sn": 27.53,
+      "kare_sayisi": 17
+    },
+    {
+      "bas_kare": 831,
+      "bit_kare": 862,
+      "bas_sn": 27.7,
+      "bit_sn": 28.73,
+      "kare_sayisi": 32
+    },
+    {
+      "bas_kare": 872,
+      "bit_kare": 879,
+      "bas_sn": 29.07,
+      "bit_sn": 29.3,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 889,
+      "bit_kare": 905,
+      "bas_sn": 29.63,
+      "bit_sn": 30.17,
+      "kare_sayisi": 17
+    },
+    {
+      "bas_kare": 919,
+      "bit_kare": 949,
+      "bas_sn": 30.63,
+      "bit_sn": 31.63,
+      "kare_sayisi": 31
+    },
+    {
+      "bas_kare": 956,
+      "bit_kare": 965,
+      "bas_sn": 31.87,
+      "bit_sn": 32.17,
+      "kare_sayisi": 10
+    },
+    {
+      "bas_kare": 976,
+      "bit_kare": 983,
+      "bas_sn": 32.53,
+      "bit_sn": 32.77,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 988,
+      "bit_kare": 1019,
+      "bas_sn": 32.93,
+      "bit_sn": 33.97,
+      "kare_sayisi": 32
+    },
+    {
+      "bas_kare": 1027,
+      "bit_kare": 1037,
+      "bas_sn": 34.23,
+      "bit_sn": 34.57,
+      "kare_sayisi": 11
+    },
+    {
+      "bas_kare": 1043,
+      "bit_kare": 1050,
+      "bas_sn": 34.77,
+      "bit_sn": 35.0,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1062,
+      "bit_kare": 1074,
+      "bas_sn": 35.4,
+      "bit_sn": 35.8,
+      "kare_sayisi": 13
+    },
+    {
+      "bas_kare": 1080,
+      "bit_kare": 1087,
+      "bas_sn": 36.0,
+      "bit_sn": 36.23,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1100,
+      "bit_kare": 1124,
+      "bas_sn": 36.67,
+      "bit_sn": 37.47,
+      "kare_sayisi": 25
+    },
+    {
+      "bas_kare": 1133,
+      "bit_kare": 1142,
+      "bas_sn": 37.77,
+      "bit_sn": 38.07,
+      "kare_sayisi": 10
+    },
+    {
+      "bas_kare": 1149,
+      "bit_kare": 1158,
+      "bas_sn": 38.3,
+      "bit_sn": 38.6,
+      "kare_sayisi": 10
+    },
+    {
+      "bas_kare": 1173,
+      "bit_kare": 1180,
+      "bas_sn": 39.1,
+      "bit_sn": 39.33,
+      "kare_sayisi": 8
+    },
+    {
+      "bas_kare": 1182,
+      "bit_kare": 1211,
+      "bas_sn": 39.4,
+      "bit_sn": 40.37,
+      "kare_sayisi": 30
+    },
+    {
+      "bas_kare": 1218,
+      "bit_kare": 1229,
+      "bas_sn": 40.6,
+      "bit_sn": 40.97,
+      "kare_sayisi": 12
+    }
+  ],
+  "video": "part2_hizli",
+  "yontem": "hareket",
+  "etiketli_kare": 165,
+  "top_gorunur_kare": 165,
+  "top_gorunmez_kare": 0,
+  "TP": 29,
+  "FP": 13,
+  "FN": 136,
+  "TN": 0,
+  "kesinlik": 0.6905,
+  "duyarlilik": 0.1758,
+  "F1": 0.2802,
+  "gorunmeyen_kare_dogrulugu": null,
+  "ort_piksel_hatasi": 25.99,
+  "medyan_piksel_hatasi": 6.07,
+  "sekme_etiket": 1,
+  "sekme_tahmin": 0,
+  "sekme_TP": 0,
+  "sekme_kesinlik": null,
+  "sekme_duyarlilik": 0.0,
+  "kontrol_edilen_kare": 165,
+  "uyum_orani": 0.2909,
+  "duzeltilen_kare": 117
+}
