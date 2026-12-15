@@ -1,0 +1,29 @@
+#DIGITAL IMAGE PROCESSING PROJECT
+#Proje Konusu: Masa Tenisi Topu Yörünge Takibi
+Bu repo Bilal Eren GÜÇLÜ, Eyüp Ensar ATLI ve Yavuz Selim GÜZEL'in proje reposudur.
+## Proje Amacı ve Yöntem
+
+Sistem, farklı ışık, arka plan ve hareket hızı koşullarında kaydedilmiş masa tenisi videolarını işleyerek topun $(x, y)$ koordinatlarını kare kare takip eder. Temel işleme hattı (pipeline) üç ana aşamadan oluşur:
+1. **Ön İşleme ve Hareket Analizi:** Gri tonlama, Gaussian Blur, kare farkı algoritmaları (2 kare farkı, 3 kare farkı, sabit arka plan farkı), eşikleme (thresholding) ve morfolojik iyileştirmeler (açma/kapama) ile hareket maskesi çıkarımı.
+2. **Renk Segmentasyonu ve Maske Birleştirme:** HSV ve Lab renk uzaylarına dönüşüm, top rengine (turuncu/beyaz) göre renk eşikleme ve hareket-renk maskelerinin (`bitwise_and` ve hibrit kurallar) birleştirilmesi.
+3. **Kontur Analizi, Takip ve İleri Hedefler:** Kontur tespiti, alan ve dairesellik (circularity) filtreleri, kareler arası merkez eşleştirme, yörünge çizimi, bulanıklık/örtülme kestirimi ve düşey ($y$) yön değişiminden sekme tespiti.
+
+---
+
+## Proje Klasör Yapısı (Temel)
+
+```text
+dip-project-masa-tenisi-topu-yorunge-takibi/
+├── data/
+│   └── README.md             # Veri seti açıklaması (%70 geliştirme / %30 test ayrımı)
+├── results/                  # Performans metrik tabloları ve çıktı görselleri/videoları
+├── src/
+│   ├── motion_mask.py        # Ön işleme ve hareket maskesi modülü
+│   ├── color_mask.py         # Renk segmentasyonu ve maske birleştirme modülü
+│   └── tracker.py            # Kontur analizi, yörünge takibi ve sekme tespiti modülü
+├── main.py                   # Ana video okuma ve modül çağırma döngüsü
+├── Literatur.md              # Akademik kaynak incelemeleri ve genel değerlendirme
+├── Rapor.md                  # Deneysel karşılaştırmalar, metrikler ve hata analizi
+├── YapayZeka.md              # Geliştirme sürecinde kullanılan yapay zekâ oturum kayıtları
+├── requirements.txt          # Proje bağımlılıkları (OpenCV, NumPy vb.)
+└── README.md                 # Proje ana dokümantasyonu
