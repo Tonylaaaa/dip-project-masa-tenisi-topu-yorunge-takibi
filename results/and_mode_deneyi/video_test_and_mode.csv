@@ -1,0 +1,7 @@
+video,mod,kare,ort_ms,ort_beyaz_piksel,ort_bilesen,medyan_bilesen
+part1_yavas,bitwise,3065,3.69,5523.3,77.05,73.0
+part1_yavas,min,3065,3.43,7584.8,49.98,45.0
+part2_hizli,bitwise,1231,3.69,10045.6,91.61,89.0
+part2_hizli,min,1231,3.38,13391.4,54.27,51.0
+part3_hizli,bitwise,1681,3.86,5174.4,32.48,28.0
+part3_hizli,min,1681,3.57,6683.8,19.19,16.0
