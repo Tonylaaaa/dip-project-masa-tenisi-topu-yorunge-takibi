@@ -16,7 +16,7 @@ Yalnızca klasik görüntü işleme kullanılır: kare farkı, renk eşikleme, m
 
 | Üye | GitHub | Görev | Dosyalar |
 |---|---|---|---|
-| Eyüp Ensar ATLI | eyupensar101 | 1. üye: hareket analizi ve ön işleme | `src/motion_mask.py` |
+| Eyüp Ensar ATLI | eyupensar101 | 1. üye: hareket analizi ve ön işleme | `src/motion_mask.py` (ilk sürüm: `src/motion_maskilk.py`) |
 | Yavuz Selim GÜZEL | yselimguzel | 2. üye: renk segmentasyonu ve maske birleştirme, veri ve etiketleme | `src/color_mask.py`, `src/clip_selector.py`, `src/label_tool.py` |
 | Bilal Eren GÜÇLÜ | Tonylaaaa | 3. üye: kontur analizi, takip ve ileri hedefler | `src/tracker.py`, `src/main.py`, `src/degerlendir.py`, `src/capraz_kontrol.py`, `src/deneyler.py` |
 
@@ -103,6 +103,8 @@ Ayrıntılar `data/README.md` dosyasındadır.
 | Görünmeyen zaman aralıkları ve özet | `results/test/part4_son/ozet.json` |
 | Başarısız örnekler | `results/test/part4_son/basarisiz_ornekler/` |
 | Ölçüm tabloları | `results/deney*/`, `results/test/metrikler.md` |
+| Ensar: hareket maskesi ilk sürüm görselleri ve `bitwise` / `min` karşılaştırması | `results/motion_balanced/`, `results/and_mode_deneyi/` |
+| Yavuz: HSV / Lab / hibrit görsel karşılaştırması ve değerlendirmesi | `results/deney2_renk_uzayi/` |
 
 **Sonuçlar** (etiketli karelerde, tahmin ≤ 15 px ise doğru):
 
@@ -127,6 +129,23 @@ Test sonucunun geliştirmeden düşük olmasının nedeni ve testin iki kez çal
 - **Kamera:** El kamerası hareketi kare farkını bozuyor (part3).
 - **Metrikler:** "Tespit oranı" etiketsiz bir ölçüdür; topun kadrajda olmadığı kareleri de paydada sayar.
 
+## Geliştirme süreci
+
+Her üye kendi kısmını kendi dalından pull request ile gönderdi; her PR'ı başka bir üye inceledi. main dalı korumalıdır: değişiklik yalnızca PR ile ve en az bir onayla birleşir.
+
+| PR | Üye | İnceleyen |
+|---|---|---|
+| [#1](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/1), [#2](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/2) — hareket maskesi | Ensar | Bilal |
+| [#3](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/3) — renk segmentasyonu, klipler, etiketler | Yavuz | Ensar |
+| [#4](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/4) — kontur, takip, değerlendirme, deneyler, rapor | Bilal | Yavuz |
+
+Ayrıntılar Rapor.md 8.1'dedir.
+
 ## Dosyalar
 
-`Rapor.md` (problem, yöntem, deneyler, sonuçlar, hata analizi, katkılar) · `Literatur.md` · `YapayZeka.md` · `data/README.md`
+| Dosya | İçerik |
+|---|---|
+| `Rapor.md` | Problem, yöntem, deneyler, sonuçlar, hata analizi, ekip katkıları ve GitHub süreci |
+| `Literatur.md` | 10 kaynak, hangi üyenin incelediği ve projede nasıl kullanıldığı |
+| `YapayZeka.md` | Üç üyenin yapay zekâ oturum kayıtları (9 oturum) |
+| `data/README.md` | Videolar, klipler, etiketler ve indirme bağlantıları |
