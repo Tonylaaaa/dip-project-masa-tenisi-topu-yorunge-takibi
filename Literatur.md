@@ -29,7 +29,7 @@ Konu 10: Masa tenisi topunun yörüngesini çıkarma (HSV + kare farkı + kontur
 | 1–3, 5, 6 | Yilmaz 2006, Suzuki ve Abe 1985, Piccardi 2004, Ning 2023, TrackNet 2019 | Bilal | Özetler ve katalog kayıtları okundu; tam metinler okunmadı. |
 | 4 | Hung 2018 | Bilal, Ensar | Bilal özeti okudu; Ensar yüklediği PDF'i okudu (YapayZeka.md, Oturum 2). |
 | 7, 8 | Li vd. 2012, Tamaki ve Saito 2013 | Ensar | Tam metinler okundu (Ensar'ın yüklediği PDF'ler; YapayZeka.md, Oturum 2). |
-| 9, 10 | Sural vd. 2002, Zhang vd. 2010 | Yavuz | Özetler Yavuz'un kaydındandır. Künye ve DOI Crossref kaydıyla doğrulandı; okuma durumu YapayZeka.md, Oturum 4'te Yavuz tarafından belirtilecek. |
+| 9, 10 | Sural vd. 2002, Zhang vd. 2010 | Yavuz | Özetler Yavuz'un kaydındandır. Künye ve DOI Crossref kaydıyla doğrulandı; okuma durumu YapayZeka.md,  Yavuz tarafından belirtildi.
 
 Kaynak dışı bırakılanlar: Simsek ve Özyer (2021) bağlantısı açılmadığı için okunamadı (Ensar). Cheng vd. (2001) ve Ford ve Roberts (1998), Gemini tarafından "veya" ile iki alternatif olarak önerildi ve doğrulanmadı (Yavuz).
 
