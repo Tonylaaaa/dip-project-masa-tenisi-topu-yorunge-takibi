@@ -74,7 +74,7 @@ Morfolojik açmanın küçük nesneleri silebildiğini, kapamanın ise parçalan
 
 ### Oturum bilgileri
 - Katılan öğrenci veya öğrenciler: Eyüp Ensar ATLI (GitHub: eyupensar101)
-- Kullanılan araç ve biliniyorsa model: Claude (Anthropic); model sürümü öğrenci tarafından doldurulacak
+- Kullanılan araç ve biliniyorsa model: Claude (Anthropic); Sonnet 5.5
 - Çalışmanın amacı: Yönergeden 1. üyenin payını çıkarmak, literatür taraması, `motion_mask.py` kod incelemesi, Git/GitHub adımları, YapayZeka.md taslağı.
 - İlgili uygulama commit'i veya pull request: yapılmadı
 - Kaynak ve kapsam notu: Bu kayıt, o oturumun sonunda hazırlanan "Claude_Oturum_Ozeti.docx" özetinden ve o oturumda üretilen `YapayZeka_eklenecek_oturumlar.md` taslağından derlenmiştir. Özet birebir sohbet kaydı değildir.
@@ -128,12 +128,12 @@ and_mode eklenirken varsayılanı bitwise olarak bıraktık. Böylece önceki de
 - Hangi kodu ve sonucu kendimiz kontrol ettik?
 bitwise_and ile ilgili örneği (64 AND 63 = 0) kendimiz kontrol ettik. CSV'deki değerleri okuyup min'in daha az parçalı maske verdiğini gördük.
 - Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?
-[Örnek: "Li (2012), Tamaki ve Saito (2013) ve Hung (2018) PDF'lerini açtık; künyeleri ve DOI bağlantılarını kontrol ettik.
+"Li (2012), Tamaki ve Saito (2013) ve Hung (2018) PDF'lerini açtık; künyeleri ve DOI bağlantılarını kontrol ettik.
 - Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?
 Semyiz Özer kaynak dışı bırakılmasının nedeni kendisi özetini çıkarsada linkin error vermesi sonucu direkt makale üzerinden bilgiyi teyit edemedim. Bu nedenle dışarıda bırakıldı
 - Bu oturumda ne öğrendik?
 cv2.bitwise_and'in gri değerlere bit bazında uygulandığını ve mantıksal VE ile aynı şey olmadığını öğrendik. İki maskenin ortak kısmını almak için eşiklemeden önce cv2.min kullanmanın doğru yol olduğunu gördük. Git'te dal açma, commit ve PR adımlarını da öğrendik.
-- Kaydı kontrol eden öğrenciler: Eyüp Ensar ATLI
+- Kaydı kontrol eden öğrenciler: Bilal Eren GÜÇLÜ,   Eyüp Ensar ATLI
 
 ---
 
@@ -227,16 +227,16 @@ Literatürdeki çalışmaların da topu hareket, renk ve şekil sırasıyla buld
 
 ### Öğrencinin dolduracağı bölüm
 - Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden?
-**[Yavuz dolduracak]**
+Olduğu gibi aldım. Herhangi bir değişiklik yapmadım.
 - Hangi kodu ve sonucu kendimiz kontrol ettik?
-Üretilen kodlar salon videoları üzerinde çalıştırıldı; ilk testte alınan `argparse --video` hatası analiz edilerek dosya seçme penceresi (`tkinter`) eklendi ve 2×2 canlı karşılaştırma çıktılarında HSV'nin beyaz klima ile cam yansımalarında ürettiği gürültü gözlemlenerek ana renk uzayı CIE Lab olarak doğrulandı. (Yavuz'un kendi kaydından.)
+Üretilen kodlar salon videoları üzerinde çalıştırıldı; ilk testte alınan `argparse --video` hatası analiz edilerek dosya seçme penceresi (`tkinter`) eklendi ve 2×2 canlı karşılaştırma çıktılarında HSV'nin beyaz klima ile cam yansımalarında ürettiği gürültü gözlemlenerek ana renk uzayı CIE Lab olarak doğrulandı.
 - Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?
-**[Yavuz dolduracak]**
+Kaynak önerilmedi. Kaynakları ben yükledim.
 - Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?
-**[Yavuz dolduracak]**
+Kaynak bilgisi vermedi. Bundan dolayı yorum istemedim, o yüzden de düzeltme olmadı bu oturumda.
 - Bu oturumda ne öğrendik?
-**[Yavuz dolduracak]**
-- Kaydı kontrol eden öğrenciler: **[Yavuz dolduracak]**
+Gürültülerin görüntü işlemeye etkisini öğrendik.
+- Kaydı kontrol eden öğrenciler: Bilal Eren GÜÇLÜ, Eyüp Ensar ATLI, Yavuz Selim GÜZEL
 
 ---
 
