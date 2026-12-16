@@ -296,10 +296,16 @@ Her üye kendi kısmını kendi dalından PR ile gönderdi; her PR'ı başka bir
 | [#2](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/2) | `feature/motion-mask` | Ensar | Bilal | onaylandı, birleştirildi |
 | [#3](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/3) | `feature/color-mask` | Yavuz | Ensar | onaylandı, birleştirildi |
 | [#4](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/4) | `feature/contour-tracking` | Bilal | Yavuz | onaylandı, birleştirildi |
+| [#5](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/5) | `Tonylaaaa-patch-1` | Bilal | Ensar | README'ye öğrenci numaraları eklendi; onaylandı, birleştirildi |
+| [#6](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/6) | `docs/belgeler-son-hal` | Bilal | Ensar | YapayZeka.md'de üç üyenin kayıtları birleştirildi; Literatür, Rapor ve README son hâline getirildi; onaylandı, birleştirildi |
+| [#7](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/7) | `Tonylaaaa-patch-2` | Bilal | Ensar | YapayZeka.md'de Ensar'ın (Oturum 2) ve Yavuz'un (Oturum 4) eksik bölümleri dolduruldu; onaylandı, birleştirildi |
+| [#8](https://github.com/Tonylaaaa/dip-project-masa-tenisi-topu-yorunge-takibi/pull/8) | `Tonylaaaa-patch-3` | Bilal | Ensar | Literatur.md'de Yavuz'un kaynaklarının okuma durumu güncellendi; onaylandı, birleştirildi |
 
 - Süreç sırasında main'e PR açılmadan doğrudan değişiklik yapıldı: `src/`, `data/` ve Deney 1 klasörleri silindi, `color_mask.py` kök dizine yüklendi. Silinenler PR #2 ve PR #4 ile geri geldi; kökteki dosya kaldırıldı.
 - Bunun tekrarlanmaması için main dalına koruma kuralı eklendi: değişiklik yalnızca PR ile ve en az bir onayla birleşebilir, main silinemez ve üzerine zorla yazılamaz.
 - PR #3'teki iki commit (`clip_selector.py`, `label_tool.py`, klipler ve etiketler) Bilal'in hesabıyla eklendi; dosyaların içeriği Yavuz'undur.
+- Kod PR'ları (#1–#4) üye sırasıyla birleştirildi: Ensar → Yavuz → Bilal. Belge PR'ları (#5–#8) kod birleştikten sonra açıldı ve her biri başka bir üyenin onayıyla birleşti.
+- PR #7 ve #8'deki öğrenci cevapları Ensar ve Yavuz'a aittir; dosyaya Bilal'in hesabıyla işlendi.
 - PR #2 incelemesinde istenen düzeltmeler (`and_mode`'un ana hatta bağlanması, eski yorumun güncellenmesi, `motion_maskilk.py`'nin kaldırılması) birleştirmeden önce yapılmadı; açık iş olarak kaldı.
 
 Yapay zekâ kullanımı: `YapayZeka.md`. Kaynaklar: `Literatur.md`.
